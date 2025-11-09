@@ -1,0 +1,16 @@
+:root {
+	--border_radius: 5px;
+	--border_blue: 3px solid var(--color_blue);
+}
+.button {
+	color: var(--color_white);
+	background-color: var(--color_blue);
+	border-radius: var(--border_radius);
+	padding-inline: 10px;
+	font-weight: 400;
+	transition: 0.5s;
+	opacity: 0.8;
+}
+.button:hover {
+	opacity: 1;
+}
